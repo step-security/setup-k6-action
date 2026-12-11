@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "grafana/setup-k6-action",
-    "synced_tag": "v1.2.2",
-    "synced_commit": "43b9fc21641a76002687994433dd586f56e791b1",
+    "synced_tag": "v1.3.0",
+    "synced_commit": "c47136d33d365efbeb9ae7266908b5dcf98cdece",
     "archived": false
   },
   "build": {
